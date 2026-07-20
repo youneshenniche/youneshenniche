@@ -20,6 +20,12 @@ Cybersecurity student at Wentworth Institute of Technology going into my junior 
 
 ---
 
+## Education
+
+**Wentworth Institute of Technology** — B.S. Cybersecurity, 2024 to 2028
+
+---
+
 ## Certifications
 
 - CompTIA Security+ — earned July 2026
@@ -29,6 +35,13 @@ Cybersecurity student at Wentworth Institute of Technology going into my junior 
 ## Skills
 
 `Active Directory` `Wazuh` `Wireshark` `Proxmox` `Windows Server` `Ubuntu Server` `PowerShell` `Bash` `Suricata` `Splunk` `Network Analysis` `SIEM` `Git`
+
+---
+
+## Activities
+
+- Cybersecurity Club, Wentworth Institute of Technology
+- Varsity Soccer, Wentworth Institute of Technology
 
 ---
 
